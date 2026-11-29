@@ -1,4 +1,4 @@
-# ``CNumberFindMaximum``
+# ``CFramework/CNumberFindMaximum-macro``
 
 Returns the greater of two comparable values.
 

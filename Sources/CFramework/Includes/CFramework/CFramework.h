@@ -27,9 +27,11 @@
 #include <CFramework/CUnsignedInteger.h>
 #include <CFramework/CUnsignedInteger32.h>
 
+#include <CFramework/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/GlobalNumericFunctions/ChoosingTheSmallestAndLargestValue/CNumberFindMaximum.h>
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/SpecialUseNumericTypes/SignedIntegers/CInteger32.h>
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/SpecialUseNumericTypes/SignedIntegers/CInteger8.h>
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/LogicalValues/CBoolean.h>
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/NullValues/CNAUGHT.h>
+#include <CFramework/ValuesAndCollections/NumbersAndBasicValues/NumericValues/CFloatingPoint64.h>
 
 #endif

@@ -11,6 +11,7 @@ Model data with numbers, Boolean values, and other fundamental types.
 ### Numeric Values
 
 - ``CFramework/CInteger``
+- ``CFramework/CFloatingPoint64``
 
 ### Null Values
 
@@ -19,3 +20,4 @@ Model data with numbers, Boolean values, and other fundamental types.
 ### Advanced Numerics
 
 - <doc:Special-Use-Numeric-Types>
+- <doc:Global-Numeric-Functions>

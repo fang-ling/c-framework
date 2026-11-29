@@ -50,11 +50,6 @@ typedef uint64_t CUnsignedInteger64;
  */
 typedef float CFloatingPoint32;
 
-/**
- * A 64-bit floating point type.
- */
-typedef double CFloatingPoint64;
-
 #if C_TARGET_ARCHITECTURE_WASM32
 #define _C_FLOATING_POINT_TYPE float
 #else
@@ -68,13 +63,6 @@ typedef double CFloatingPoint64;
  * A 64-bit application treats `CFloatingPoint` a 64-bit, IEEE double-precision floating point type.
  */
 typedef _C_FLOATING_POINT_TYPE CFloatingPoint;
-
-#define CNumberFindMaximum(x, y)                                                                                                                                                   \
-  ({                                                                                                                                                                               \
-    __auto_type _x = (x);                                                                                                                                                          \
-    __auto_type _y = (y);                                                                                                                                                          \
-    _x > _y ? _x : _y;                                                                                                                                                             \
-  })
 
 #define CNumberFindMinimum(x, y)                                                                                                                                                   \
   ({                                                                                                                                                                               \
