@@ -31,5 +31,6 @@
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/SpecialUseNumericTypes/SignedIntegers/CInteger8.h>
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/LogicalValues/CBoolean.h>
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/NullValues/CNAUGHT.h>
+#include <CFramework/ValuesAndCollections/NumbersAndBasicValues/NumericValues/CFloatingPoint64.h>
 
 #endif

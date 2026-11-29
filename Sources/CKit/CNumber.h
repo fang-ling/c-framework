@@ -50,11 +50,6 @@ typedef uint64_t CUnsignedInteger64;
  */
 typedef float CFloatingPoint32;
 
-/**
- * A 64-bit floating point type.
- */
-typedef double CFloatingPoint64;
-
 #if C_TARGET_ARCHITECTURE_WASM32
 #define _C_FLOATING_POINT_TYPE float
 #else
