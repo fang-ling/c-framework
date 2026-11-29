@@ -11,6 +11,7 @@ Model data with numbers, Boolean values, and other fundamental types.
 ### Numeric Values
 
 - ``CFramework/CInteger``
+- ``CFramework/CFloatingPoint64``
 
 ### Null Values
 
