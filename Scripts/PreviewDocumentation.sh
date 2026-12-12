@@ -35,6 +35,7 @@ HEADERS=(
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/GlobalNumericFunctions/ChoosingTheSmallestAndLargestValue/CNumberFindMaximum.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/SpecialUseNumericTypes/SignedIntegers/CInteger32.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/SpecialUseNumericTypes/SignedIntegers/CInteger8.h
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/SpecialUseNumericTypes/UnsignedIntegers/CUnsignedInteger8.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ValuesAndCollections/NumbersAndBasicValues/LogicalValues/CBoolean.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ValuesAndCollections/NumbersAndBasicValues/NullValues/CNAUGHT.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ValuesAndCollections/NumbersAndBasicValues/NumericValues/CFloatingPoint64.h

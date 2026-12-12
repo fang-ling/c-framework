@@ -7,6 +7,7 @@ Work with fixed-width numeric types of different sizes.
 ### Unsigned Integers
 
 - ``CFramework/CUnsignedInteger``
+- ``CFramework/CUnsignedInteger8``
 - ``CFramework/CUnsignedInteger32``
 
 ### Signed Integers
