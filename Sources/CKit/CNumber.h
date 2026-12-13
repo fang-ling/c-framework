@@ -26,11 +26,6 @@
 C_ASSUME_NONNULL_BEGIN
 
 /**
- * A 8-bit unsigned integer value type.
- */
-typedef uint8_t CUnsignedInteger8;
-
-/**
  * A 16-bit signed integer value type.
  */
 typedef int16_t CInteger16;
@@ -63,13 +58,6 @@ typedef float CFloatingPoint32;
  * A 64-bit application treats `CFloatingPoint` a 64-bit, IEEE double-precision floating point type.
  */
 typedef _C_FLOATING_POINT_TYPE CFloatingPoint;
-
-#define CNumberFindMinimum(x, y)                                                                                                                                                   \
-  ({                                                                                                                                                                               \
-    __auto_type _x = (x);                                                                                                                                                          \
-    __auto_type _y = (y);                                                                                                                                                          \
-    _x < _y ? _x : _y;                                                                                                                                                             \
-  })
 
 #define CNumberCalculateAbsoluteValue(value) ((value) < 0 ? -(value) : (value))
 

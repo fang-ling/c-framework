@@ -1,4 +1,4 @@
-# ``CNumberFindMinimum``
+# ``CFramework/CNumberFindMinimum``
 
 Returns the lesser of two comparable values.
 
