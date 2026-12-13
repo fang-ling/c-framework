@@ -28,6 +28,7 @@
 #include <CFramework/CUnsignedInteger32.h>
 
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/GlobalNumericFunctions/ChoosingTheSmallestAndLargestValue/CNumberFindMaximum.h>
+#include <CFramework/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/GlobalNumericFunctions/ChoosingTheSmallestAndLargestValue/CNumberFindMinimum.h>
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/SpecialUseNumericTypes/SignedIntegers/CInteger32.h>
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/SpecialUseNumericTypes/SignedIntegers/CInteger8.h>
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/SpecialUseNumericTypes/UnsignedIntegers/CUnsignedInteger8.h>

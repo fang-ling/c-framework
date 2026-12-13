@@ -59,13 +59,6 @@ typedef float CFloatingPoint32;
  */
 typedef _C_FLOATING_POINT_TYPE CFloatingPoint;
 
-#define CNumberFindMinimum(x, y)                                                                                                                                                   \
-  ({                                                                                                                                                                               \
-    __auto_type _x = (x);                                                                                                                                                          \
-    __auto_type _y = (y);                                                                                                                                                          \
-    _x < _y ? _x : _y;                                                                                                                                                             \
-  })
-
 #define CNumberCalculateAbsoluteValue(value) ((value) < 0 ? -(value) : (value))
 
 /**
