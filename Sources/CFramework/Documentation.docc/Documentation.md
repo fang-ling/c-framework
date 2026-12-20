@@ -12,3 +12,7 @@ The CFramework defines a base layer of functionality for writing C programs.
 
 - <doc:Numbers-and-Basic-Values>
 - <doc:Strings-and-Text>
+
+### Programming Tasks
+
+- <doc:Input-and-Output>
