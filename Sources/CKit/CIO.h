@@ -26,8 +26,6 @@
 
 C_ASSUME_NONNULL_BEGIN
 
-#define CIOScanWithFormat scanf
-
 #define CIOPrintWithFormat printf
 
 C_ASSUME_NONNULL_END
