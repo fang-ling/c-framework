@@ -32,7 +32,7 @@ let package = Package(
     .library(name: "CFramework", targets: ["CFramework"])
   ],
   dependencies: [
-    .package(path: "../testing-framework")
+    .package(url: "https://github.com/fang-ling/testing-framework.git", from: "0.0.0-snapshot.0")
   ],
   targets: [
     .target(name: "CFramework", publicHeadersPath: "Includes"),
