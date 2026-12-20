@@ -4,6 +4,10 @@ Print values to the console, read from and write to text streams, and use comman
 
 ## Topics
 
+### Text Output
+
+- ``CFramework/CIOPrintWithFormat``
+
 ### Command Line Input
 
 - ``CFramework/CIOScanWithFormat``
