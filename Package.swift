@@ -20,14 +20,29 @@
 
 import PackageDescription
 
+#if os(Linux)
+let cLanguageStandard: CLanguageStandard? = .c89
+#else
+let cLanguageStandard: CLanguageStandard? = nil
+#endif
+
 let package = Package(
   name: "c-framework",
   products: [
     .library(name: "CFramework", targets: ["CFramework"])
   ],
+  dependencies: [
+    .package(path: "../testing-framework")
+  ],
   targets: [
     .target(name: "CFramework", publicHeadersPath: "Includes"),
-    .testTarget(name: "CFrameworkTests", dependencies: ["CFramework"])
+    .testTarget(
+      name: "CFrameworkTests",
+      dependencies: [
+        "CFramework",
+        .product(name: "TestingFramework", package: "testing-framework")
+      ]
+    )
   ],
-  cLanguageStandard: .c89
+  cLanguageStandard: cLanguageStandard
 )
