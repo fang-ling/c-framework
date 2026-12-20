@@ -22,7 +22,11 @@
 #include <CFramework/CBase.h>
 #include <CFramework/CTargetConditionals.h>
 
+#if !C_TARGET_COMPILER_ASSEMBLY
+
 #include <math.h>
+
+#endif
 
 #if !C_TARGET_COMPILER_ASSEMBLY
 
