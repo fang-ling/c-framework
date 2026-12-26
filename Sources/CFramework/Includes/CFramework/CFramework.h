@@ -29,7 +29,9 @@
 
 #include <CFramework/ProgrammingTasks/InputAndOutput/CommandLineInput/CIOScanWithFormat.h>
 #include <CFramework/ProgrammingTasks/InputAndOutput/TextOutput/CIOPrintWithFormat.h>
+
 #include <CFramework/ProgrammingTasks/ManualMemoryManagement/MemoryManagement/CMemoryAllocate.h>
+#include <CFramework/ProgrammingTasks/ManualMemoryManagement/MemoryManagement/CMemoryDeallocate.h>
 
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/GlobalNumericFunctions/ChoosingTheSmallestAndLargestValue/CNumberFindMaximum.h>
 #include <CFramework/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/GlobalNumericFunctions/ChoosingTheSmallestAndLargestValue/CNumberFindMinimum.h>
