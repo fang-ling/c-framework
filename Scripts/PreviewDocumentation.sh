@@ -34,6 +34,7 @@ HEADERS=(
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/CUnsignedInteger32.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ProgrammingTasks/InputAndOutput/CommandLineInput/CIOScanWithFormat.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ProgrammingTasks/InputAndOutput/TextOutput/CIOPrintWithFormat.h
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ProgrammingTasks/ManualMemoryManagement/MemoryManagement/CMemoryAllocate.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/GlobalNumericFunctions/ChoosingTheSmallestAndLargestValue/CNumberFindMaximum.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/GlobalNumericFunctions/ChoosingTheSmallestAndLargestValue/CNumberFindMinimum.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/ValuesAndCollections/NumbersAndBasicValues/AdvancedNumerics/SpecialUseNumericTypes/SignedIntegers/CInteger32.h

@@ -26,10 +26,6 @@
 
 C_ASSUME_NONNULL_BEGIN
 
-#define CMemoryAllocate calloc
-
-#define CMemoryDeallocate free
-
 #define CMemoryCopy memmove
 
 #define CMemoryCompare memcmp
