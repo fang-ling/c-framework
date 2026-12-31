@@ -19,40 +19,59 @@
 #ifndef C_TARGET_CONDITIONALS_H
 #define C_TARGET_CONDITIONALS_H
 
-#if defined(__APPLE__)
+#if __has_include(<TargetConditionals.h>)
 
-#define C_TARGET_OS_APPLE   1
-#define C_TARGET_OS_FREEBSD 0
-#define C_TARGET_OS_LINUX   0
-#define C_TARGET_OS_WASI    0
+#include <TargetConditionals.h>
+
+#endif
+
+#if defined(__APPLE__) && !TARGET_OS_MACCATALYST
+
+#define C_TARGET_OS_APPLE              1
+#define C_TARGET_OS_APPLE_MAC_CATALYST 0
+#define C_TARGET_OS_FREEBSD            0
+#define C_TARGET_OS_LINUX              0
+#define C_TARGET_OS_WASI               0
+
+#elif TARGET_OS_MACCATALYST
+
+#define C_TARGET_OS_APPLE              1
+#define C_TARGET_OS_APPLE_MAC_CATALYST 1
+#define C_TARGET_OS_FREEBSD            0
+#define C_TARGET_OS_LINUX              0
+#define C_TARGET_OS_WASI               0
 
 #elif defined(__FreeBSD__)
 
-#define C_TARGET_OS_APPLE   0
-#define C_TARGET_OS_FREEBSD 1
-#define C_TARGET_OS_LINUX   0
-#define C_TARGET_OS_WASI    0
+#define C_TARGET_OS_APPLE              0
+#define C_TARGET_OS_APPLE_MAC_CATALYST 0
+#define C_TARGET_OS_FREEBSD            1
+#define C_TARGET_OS_LINUX              0
+#define C_TARGET_OS_WASI               0
 
 #elif defined(__linux__)
 
-#define C_TARGET_OS_APPLE   0
-#define C_TARGET_OS_FREEBSD 0
-#define C_TARGET_OS_LINUX   1
-#define C_TARGET_OS_WASI    0
+#define C_TARGET_OS_APPLE              0
+#define C_TARGET_OS_APPLE_MAC_CATALYST 0
+#define C_TARGET_OS_FREEBSD            0
+#define C_TARGET_OS_LINUX              1
+#define C_TARGET_OS_WASI               0
 
 #elif defined(__wasi__)
 
-#define C_TARGET_OS_APPLE   0
-#define C_TARGET_OS_FREEBSD 0
-#define C_TARGET_OS_LINUX   0
-#define C_TARGET_OS_WASI    1
+#define C_TARGET_OS_APPLE              0
+#define C_TARGET_OS_APPLE_MAC_CATALYST 0
+#define C_TARGET_OS_FREEBSD            0
+#define C_TARGET_OS_LINUX              0
+#define C_TARGET_OS_WASI               1
 
 #else
 
-#define C_TARGET_OS_APPLE   0
-#define C_TARGET_OS_FREEBSD 0
-#define C_TARGET_OS_LINUX   0
-#define C_TARGET_OS_WASI    0
+#define C_TARGET_OS_APPLE              0
+#define C_TARGET_OS_APPLE_MAC_CATALYST 0
+#define C_TARGET_OS_FREEBSD            0
+#define C_TARGET_OS_LINUX              0
+#define C_TARGET_OS_WASI               0
 
 #endif
 
