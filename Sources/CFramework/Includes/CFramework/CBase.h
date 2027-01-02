@@ -7,7 +7,7 @@
  *
  *  This source file is part of the CFramework open source project
  *
- *  Copyright (c) 2026 Fang Ling <fangling@fangl.ing>
+ *  Copyright (c) 2026-2027 Fang Ling <fangling@fangl.ing>
  *  Licensed under Apache License v2.0
  *
  *  See LICENSE for license information
@@ -34,5 +34,16 @@
 #define C_IGNORE_DIAGNOSTIC_BEGIN    __C_PRAGMA(clang diagnostic push)
 #define C_IGNORE_DIAGNOSTIC(warning) __C_PRAGMA(clang diagnostic ignored warning)
 #define C_IGNORE_DIAGNOSTIC_END      __C_PRAGMA(clang diagnostic pop)
+
+#define __C_DEFER_CONCAT_(a, b) a##b
+#define __C_DEFER_NAME_(a, b) __C_DEFER_CONCAT_(a, b)
+
+C_INLINE void __CDeferCleanup(__strong void (^*block)(void)) {
+  if (*block) {
+    (*block)();
+  }
+}
+
+#define defer __attribute__((unused, cleanup(__CDeferCleanup))) void (^__C_DEFER_NAME_(defer_var_, __COUNTER__))(void) = ^
 
 #endif
