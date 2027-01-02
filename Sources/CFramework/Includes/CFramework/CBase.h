@@ -19,6 +19,8 @@
 #ifndef C_BASE_H
 #define C_BASE_H
 
+#include <CFramework/CTargetConditionals.h>
+
 #define let __auto_type
 
 #define __C_PRAGMA(x) _Pragma(#x)
@@ -38,11 +40,15 @@
 #define __C_DEFER_CONCAT_(a, b) a##b
 #define __C_DEFER_NAME_(a, b) __C_DEFER_CONCAT_(a, b)
 
+#if !C_TARGET_COMPILER_ASSEMBLY
+
 C_INLINE void __CDeferCleanup(__strong void (^*block)(void)) {
   if (*block) {
     (*block)();
   }
 }
+
+#endif
 
 #define defer __attribute__((unused, cleanup(__CDeferCleanup))) void (^__C_DEFER_NAME_(defer_var_, __COUNTER__))(void) = ^
 
